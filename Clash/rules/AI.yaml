@@ -52,6 +52,8 @@ payload:
 - DOMAIN-SUFFIX,openart.ai
 - DOMAIN-SUFFIX,jasper.ai
 - DOMAIN-SUFFIX,meta.ai
+- DOMAIN,ai.meta.com
+- DOMAIN-SUFFIX,muse.ai
 - DOMAIN-SUFFIX,dify.ai
 - DOMAIN-SUFFIX,x.ai
 - DOMAIN-KEYWORD,chatgpt
