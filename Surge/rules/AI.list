@@ -53,6 +53,12 @@ DOMAIN-SUFFIX,jasper.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN,ai.meta.com
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,devinenterprise.com
+DOMAIN-SUFFIX,devinapps.com
+DOMAIN,server.codeium.com
+DOMAIN,unleash.codeium.com
+DOMAIN,static.windsurf.com
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-KEYWORD,chatgpt
