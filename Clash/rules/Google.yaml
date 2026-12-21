@@ -310,6 +310,8 @@ payload:
 - DOMAIN-SUFFIX,google.co.za
 - DOMAIN-SUFFIX,google.co.zm
 - DOMAIN-SUFFIX,google.co.zw
+- DOMAIN-SUFFIX,gemini.com
+- DOMAIN-SUFFIX,gemini.google.com
 - DOMAIN-SUFFIX,google.com
 - DOMAIN-SUFFIX,google.com.af
 - DOMAIN-SUFFIX,google.com.ag

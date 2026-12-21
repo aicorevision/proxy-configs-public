@@ -63,7 +63,6 @@ payload:
 - DOMAIN-SUFFIX,x.ai
 - DOMAIN-KEYWORD,chatgpt
 - DOMAIN-KEYWORD,perplexity
-- DOMAIN-KEYWORD,gemini
 - DOMAIN-KEYWORD,copilot
 - DOMAIN,copilot.microsoft.com
 - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
@@ -115,7 +114,6 @@ payload:
 - DOMAIN-SUFFIX,bard.google.com
 - DOMAIN-SUFFIX,deepmind.com
 - DOMAIN-SUFFIX,deepmind.google
-- DOMAIN-SUFFIX,gemini.google.com
 - DOMAIN-SUFFIX,generativeai.google
 - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 - DOMAIN-SUFFIX,apis.google.com
