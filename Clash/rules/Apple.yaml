@@ -21,7 +21,6 @@ payload:
 - DOMAIN-SUFFIX,Apple.co
 - DOMAIN-SUFFIX,Apple.com
 - DOMAIN-SUFFIX,cdn-Apple.com
-- IP-CIDR,17.0.0.0/8
 - DOMAIN-KEYWORD,apple-support.akadns.net
 - DOMAIN-KEYWORD,apple.com.akadns.net
 - DOMAIN-KEYWORD,apple.com.edgekey.net
