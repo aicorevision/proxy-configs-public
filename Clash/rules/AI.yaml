@@ -38,7 +38,6 @@ payload:
 - DOMAIN,alkalicore-pa.clients6.google.com
 - DOMAIN-SUFFIX,aistudio.google.com
 - DOMAIN,jules.google.com
-- DOMAIN,api.github.com
 - DOMAIN-SUFFIX,githubcopilot.com
 - DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 - DOMAIN-SUFFIX,sora.com
